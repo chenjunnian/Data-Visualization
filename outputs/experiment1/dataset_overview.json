@@ -1,0 +1,22 @@
+{
+  "row_count": 924,
+  "column_count": 12,
+  "columns": [
+    "bjsj",
+    "bjnr",
+    "bjlbdm",
+    "bjlxdm",
+    "bjxldm",
+    "bjlbmc",
+    "bjlxmc",
+    "bjxlmc",
+    "date",
+    "hour",
+    "weekday",
+    "weekday_cn"
+  ],
+  "time_min": "2024-01-24 00:10:43",
+  "time_max": "2024-04-11 23:59:47",
+  "main_category_count": 11,
+  "sub_category_count": 60
+}

@@ -1,0 +1,13 @@
+实验 2 结果摘要
+================
+
+基线模型 Precision(macro): 0.9155
+基线模型 Recall(macro): 0.9111
+基线模型 F1(macro): 0.9107
+
+最优结果概览:
+- 最高 F1 来自 mean (缺失率 20%)，F1 = 0.9327
+- 最高 nF1 来自 mean (缺失率 20%)，nF1 = 1.0280
+- 最低 RMSE 来自 iterative_bayesian (缺失率 20%)，RMSE = 0.4831
+
+完整结果详见 experiment2_results.csv。

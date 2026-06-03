@@ -1,0 +1,31 @@
+{
+  "feature_names": [
+    "sepal length (cm)",
+    "sepal width (cm)",
+    "petal length (cm)",
+    "petal width (cm)"
+  ],
+  "class_names": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "train_shape": [
+    105,
+    4
+  ],
+  "test_shape": [
+    45,
+    4
+  ],
+  "train_label_distribution": {
+    "setosa": 35,
+    "versicolor": 35,
+    "virginica": 35
+  },
+  "test_label_distribution": {
+    "setosa": 15,
+    "versicolor": 15,
+    "virginica": 15
+  }
+}

@@ -1,0 +1,21 @@
+head,relation,tail
+Python,创始人,Guido van Rossum
+Python,首次发布,1991年
+Python,类型系统,动态类型
+Python,执行方式,解释执行
+列表,可变性,可变
+元组,可变性,不可变
+字典,数据结构,键值对
+集合,特性,元素唯一
+列表,创建语法,方括号
+字典,创建语法,花括号
+NumPy,主要功能,数值计算
+Pandas,主要功能,数据分析
+PyTorch,主要功能,深度学习
+Flask,类型,Web框架
+Django,类型,Web框架
+装饰器,语法符号,@
+生成器,关键字,yield
+类,定义关键字,class
+函数,定义关键字,def
+异常,捕获语法,try except
